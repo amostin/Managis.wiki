@@ -13,7 +13,7 @@ Pour les utilisateurs de IOS,
    1. Entrez un nom de votre choix.
    1. Entrez votre adresse mail.
    1. Entrez un mot de passe de votre choix et confirmez le.
-   1. Lisez les CGU, fermer la fenetre en cliqaunt sur la case dans le coin supérieur droit et cochez la case "Lu et accepté le CGU".
+   1. Lisez les CGU, fermer la fenetre en cliquant sur la case dans le coin supérieur droit et cochez la case "Lu et accepté le CGU".
    1. Cochez le captcha.
    1. Cliquez sur "Inscription".
 1. Cliquez sur "Gestion des événements" puis sur "Créer votre événement" ou sur le bouton "Commencez dès maintenant".
